@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, inicial-scale=1.0">
+  <title>Conecta Idoso</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+    .controle-fonte { font-size: 14px; }
+  </style>
+</head>
+<body class="font-sans bg-blue-900 text-white">
+
+  <header id="topo" class="bg-blue-800 text-center py-6 shadow-lg">
+    <h1 class="font-bold text-4xl">Conecta Idoso</h1>
+    <p class="mt-2 text-xl">Tecnologia simples para todos</p>
+  </header>
+
+  <main id="conteudo" class="p-6 grid gap-6 grid-cols-1 sm:grid-cols-2">
+    <a href="#whatsapp" class="p-10 flex flex-col items-center bg-green-500 rounded-2xl shadow-lg hover:bg-green-600">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" class="w-24 h-24 mb-6">
+      <span class="font-semibold text-2xl">Aprender WhatsApp</span>
+    </a>
+    <a href="#google" class="p-10 flex flex-col items-center bg-gray-300 text-black rounded-2xl shadow-lg hover:bg-gray-400">
+      <img src="https://cdn-icons-png.flaticon.com/512/300/300221.png" alt="Google" class="w-24 h-24 mb-6">
+      <span class="font-semibold text-2xl">Pesquisar no Google</span>
+    </a>
+    <a href="#youtube" class="p-10 flex flex-col items-center bg-red-400 rounded-2xl shadow-lg hover:bg-red-500">
+      <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube" class="w-24 h-24 mb-6">
+      <span class="font-semibold text-2xl">Assistir Vídeos</span>
+    </a>
+    <a href="#chamadas" class="p-10 flex flex-col items-center bg-blue-900 bg-opacity-80 rounded-2xl shadow-lg hover:bg-opacity-90">
+      <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Chamadas" class="w-24 h-24 mb-6">
+      <span class="font-semibold text-2xl">Fazer Chamadas</span>
+    </a>
+  </main>
+
+  <section id="whatsapp" class="p-8 bg-green-100 text-black leading-relaxed">
+    <h2 class="mb-4 font-bold text-3xl">Como usar o WhatsApp</h2>
+    <ol class="list-decimal list-inside space-y-4 text-xl">
+      <li>Abrir o aplicativo WhatsApp no celular.</li>
+      <li>Escolher o contato ou grupo para enviar mensagem.</li>
+      <li>Escrever o texto e tocar em "Enviar".</li>
+      <li>Segurar o ícone de microfone para mandar áudio.</li>
+      <li>Acessar a aba <strong>Status</strong> para ver atualizações de amigos.</li>
+      <li>Dentro de uma conversa, tocar no ícone de telefone (chamada de voz) ou câmera (chamda de vídeos) para ligar.</li>
+    </ol>
+  </section>
+
+  <hr class="my-6 border-t border-gray-300">
+
+  <section id="google" class="p-8 bg-gray-100 text-black leading-relaxed">
+    <h2 class="mb-4 font-bold text-3xl">Como pesquisar no Google</h2>
+    <ol class="list-decimal list-inside space-y-4 text-xl">
+      <li>Abrir o navegador de internet ou app Google.</li>
+      <li>Digitar o que deseja pesquisar na barra de busca.</li>
+      <li>Tocar no ícone de microfone para pesquisar por voz.</li>
+      <li>Clicar nos resultados para abrir os sites.</li>
+    </ol>
+  </section>
+
+  <hr class="my-6 border-t border-gray-300">
+
+  <section id="youtube" class="p-8 bg-red-100 text-black leading-relaxed">
+    <h2 class="mb-4 font-bold text-3xl">Como assistir vídeos no YouTube</h2>
+    <ol class="list-decimal list-inside space-y-4 text-xl">
+      <li>Abrir o aplicativo ou site do YouTube.</li>
+      <li>Digitar ou falar o nome do vídeo na barra de busca.</li>
+      <li>Tocar no vídeo para começar a assistir.</li>
+      <li>Usar o botão de tela cheia para ampliar.</li>
+      <li>Curtir ou se inscrever no canal se desejar.</li>
+    </ol>
+  </section>
+
+  <hr class="my-6 border-t border-gray-300">
+
+  <section id="chamadas" class="p-8 bg-blue-100 text-black leading-relaxed">
+    <h2 class="mb-4 font-bold text-3xl">Como fazer chamadas</h2>
+    <ol class="list-decimal list-inside space-y-4 text-xl">
+      <li>Abrir o aplicativo de telefone no celular.</li>
+      <li>Digitar o número desejado no teclado.</li>
+      <li>Ou escolher o contato salvo na agenda.</li>
+      <li>Tocar no botão verde para ligar.</li>
+      <li>Quando receber ligação, deslizar o botão verde para atender.</li>
+    </ol>
+  </section>
+
+  <a href="#topo" class="fixed bottom-6 right-6 bg-blue-700 text-white text-2xl px-5 py-3 rounded-full shadow-lg">↑</a>
+
+  <div class="fixed bottom-6 left-6 flex gap-2 z-50">
+    <button type="button" onclick="aumentarFonte()" class="controle-fonte bg-gray-800 text-white px-4 py-2 rounded">A+</button>
+    <button type="button" onclick="diminuirFonte()" class="controle-fonte bg-gray-800 text-white px-4 py-2 rounded">A-</button>
+    <button type="button" onclick="restaurarFonte()" class="controle-fonte bg-gray-600 text-white px-3 py-2 rounded">Reset</button>
+  </div>
+
+  <footer class="bg-blue-800 text-white text-center py-6 mt-6">
+    <p class="text-lg">Conecta Idoso © 2025 - Inclusão digital para todos</p>
+  </footer>
+
+  <script>
+    (function(){
+      const raiz = document.documentElement
+      const minimo = 14
+      const maximo = 26
+      const passo = 2
+      raiz.style.fontSize = "18px"
+
+      window.aumentarFonte = function(){
+        const atual = parseFloat(getComputedStyle(raiz).fontSize)
+        const novo = Math.min(maximo, atual + passo)
+        raiz.style.fontSize = novo + "px"
+      }
+
+      window.diminuirFonte = function(){
+        const atual = parseFloat(getComputedStyle(raiz).fontSize)
+        const novo = Math.max(minimo, atual - passo)
+        raiz.style.fontSize = novo + "px"
+      }
+
+      window.restaurarFonte = function(){
+        raiz.style.fontSize = "18px"
+      }
+    })()
+  </script>
+
+</body>
+</html>
